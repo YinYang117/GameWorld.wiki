@@ -19,7 +19,7 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | ownerId | integer | not null |
-| title | string(4-40) | not null |
+| productTitle | string(4-40) | not null |
 | mainImage | string(4-256) | not null |
 | mainImageAlt | string(2-256) | not null |
 | description | text(min:40) | not null |
