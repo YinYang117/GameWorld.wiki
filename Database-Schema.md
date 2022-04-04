@@ -25,6 +25,7 @@
 | description | text(min:40) | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+
 ownerId references user.id
 
 ## Discussion
@@ -36,6 +37,7 @@ ownerId references user.id
 | message | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+
 userId references user.id
 productId references product.id
 
@@ -52,5 +54,6 @@ productId references product.id
 |-------------|-----------|---------|
 | productId | integer | not null |
 | tagId | integer | not null |
+
 Joins products to tags in many to many
 
