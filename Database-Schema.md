@@ -22,7 +22,7 @@
 | title | string(4-40) | not null |
 | mainImage | string(4-256) | not null |
 | mainImageAlt | string(2-256) | not null |
-| description | text(40) | not null |
+| description | text(min:40) | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 ownerId references user.id
