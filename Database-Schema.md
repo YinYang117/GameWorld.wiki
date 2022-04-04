@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## User
 | column name    | data type     | details     |
 |----------------|---------------|-------------|
 | id            | integer      | not null, primary key |
@@ -14,7 +14,7 @@
 | updated_at | datetime | not null|
 
 
-## Products
+## Product
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -41,7 +41,7 @@ ownerId references user.id
 userId references user.id
 productId references product.id
 
-## Tags
+## Tag
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
@@ -49,7 +49,7 @@ productId references product.id
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
-## Product Tags
+## ProductTag
 | column name | data type | details |
 |-------------|-----------|---------|
 | productId | integer | not null |
