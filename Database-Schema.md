@@ -27,7 +27,6 @@
 | updatedAt | timestamp | not null |
 ownerId references user.id
 
-
 ## Discussion
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -44,9 +43,14 @@ productId references product.id
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| productId | integer | not null |
-| tags | array? | not null |
+| tags | string(3-30) | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
-productId references product.id
+
+## Product Tags
+| column name | data type | details |
+|-------------|-----------|---------|
+| productId | integer | not null |
+| tagId | integer | not null |
+Joins products to tags in many to many
 
