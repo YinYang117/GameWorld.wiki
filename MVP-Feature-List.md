@@ -1,5 +1,5 @@
 # MVP List
-BlizzCamp is a HipCamp clone for fantastical locations.
+Game World is your Product Hunt clone for video games!
 
 ## New Account Creation, Log in, Log out, and guest.
 * A new User can sign up.
