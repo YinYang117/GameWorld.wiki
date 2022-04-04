@@ -5,7 +5,7 @@
 |----------------|---------------|-------------|
 | id            | integer      | not null, primary key |
 | username | string(4-60) | not null |
-| email | string(7-256) | not null, unique |
+| email | string(6-256) | not null, unique |
 | hashed_password | string.binary | not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
