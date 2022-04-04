@@ -7,9 +7,6 @@ Game World is your Product Hunt clone for video games!
 * A logged in User maybe log out.
 * A Demo user will be availible that can interact with the site as a logged in User.
 
-## Host on Heroku
-Hosted on Heroku at https://
-
 ## Products
 * A logged in User can post a new product.
 * A logged in User can see all their products.
